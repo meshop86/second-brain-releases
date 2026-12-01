@@ -1,4 +1,4 @@
 {
- "payload": "{\"build\":\"202612010149\",\"native\":\"2.1.0\",\"url\":\"https://github.com/meshop86/second-brain-releases/releases/download/b202612010149/bundle.zip\",\"sha256\":\"551deb96aacc4ea416ac5e58bf05911b2dc4b50c8519b9a9ca8d5b2c036606a0\"}",
- "sig": "mOjuSpCCpLx4HpApIcqqPhOd7jLir2+UqshGg+MUSJ6fRcnaMhSj8wUIo+ETt5kFGIG7jX8VHhqCHV7ev/92Ew=="
+ "payload": "{\"build\":\"202612010408\",\"native\":\"2.1.0\",\"url\":\"https://github.com/meshop86/second-brain-releases/releases/download/b202612010408/bundle.zip\",\"sha256\":\"baf0b139faefafb35ad320ee3830ccafbef446c03403b0b8409dc9c8057bb71d\"}",
+ "sig": "T08Nml7wBujaWOihYOXbxB2jek9opyvg6oDr8asZyTZPn+/h/g+RFlROywn52xNDg3RuXx6pXp5LWvLPgNFBjw=="
 }
